@@ -4,9 +4,9 @@ Behavior of Luma Updater can be customized via configuration file.
 
 The configuration file must be located in any of the following locations:
 
-- /lumaupdater.cfg
-- /3DS/lumaupdater.cfg
-- /luma/lumaupdater.cfg
+- `/lumaupdater.cfg`
+- `/3DS/lumaupdater.cfg`
+- `/luma/lumaupdater.cfg`
 
 If using Luma Updater as a .3dsx (via hblauncher), you can also put the configuration file in the same folder as the .3dsx file
 
