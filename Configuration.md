@@ -18,7 +18,8 @@ Available options are:
 
 | Option name | Description | Type |
 |-------------|-------------|------|
-| `payload path` | Path to the A9LH Luma3DS payload (default `arm9loaderhax.bin`) | UNIX-style path including filename |
+| `payload type` | Type of payload (a9lh, menuhax, homebrew) | `a9lh`, `menuhax` or `homebrew` |
+| `payload path` | Path to the A9LH/Menuhax/Homebrew Luma3DS payload (default `arm9loaderhax.bin`) | UNIX-style path including filename |
 | `backup` | Enable or disable saving of payloads before upgrading them (default enabled) | `yes` or `no` |
 | `selfupdate` | Enable or disable updating of the updater (default enabled) | `yes` or `no` |
 | `log enable` | Enable or disable saving of log files with updating progress (for debugging in case of errors) | `yes` or `no` |
