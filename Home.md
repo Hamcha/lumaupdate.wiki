@@ -1,1 +1,3 @@
-Welcome to the lumaupdate wiki!
+## Pages
+
+#### [Configuration file howto](Configuration)
